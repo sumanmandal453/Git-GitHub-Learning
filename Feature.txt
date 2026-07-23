@@ -1,4 +1,0 @@
-College: NSHM
-Gender: Male
-department: Data Science
-
